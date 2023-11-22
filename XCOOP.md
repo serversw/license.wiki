@@ -1,7 +1,7 @@
 
 opensource | version | license | URL
 -- | -- | -- | --
-EPPLUS | 4.5.3.1 | LGPL-3.0-or-later   license | 75
+EPPLUS | 4.5.3.1 | LGPL-3.0-or-later   license | https://www.nuget.org/packages/EPPlus/4.5.3.1
 tomcat-util | 8.5.34 | Apache License 2.0 | http://tomcat.apache.org
 javax.servlet-api | 3.1.0 | CDDL GPL 2.0 | https://mvnrepository.com/artifact/javax.servlet/javax.servlet-api
 jsp-api | 2.1 | CDDL GPL 2.0 | https://mvnrepository.com/artifact/javax.servlet/jsp-api
