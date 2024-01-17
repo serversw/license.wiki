@@ -1,8 +1,6 @@
 
 opensource | version | license | URL
 -- | -- | -- | --
-JDK | 11 | Apache License 2.0 | http://tomcat.apache.org
-Sprint Boot | 2.7.14 | Apache License 2.0 | http://tomcat.apache.org
 Webpack | 5.89.0 | MIT | https://www.npmjs.com/package/webpack
 json-simple | 1.1 | Apache License 2.0 | https://mvnrepository.com/artifact/com.googlecode.json-simple/json-simple
 vue-resize-directive | 1.2.0 | MIT License | https://github.com/David-Desmaisons/Vue.resize
