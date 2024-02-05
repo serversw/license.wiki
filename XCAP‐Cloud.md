@@ -1,4 +1,4 @@
-opensource | license | version | url
+opensource | version| license| url
 -- | -- | -- | --
 ag-grid-community | 28.2.1 | MIT License | https://github.com/ag-grid/ag-grid
 uppy | 2.1.6 | MIT License | https://github.com/transloadit/uppy
