@@ -8,6 +8,7 @@ jsp-api | 2.1 | CDDL GPL 2.0 | https://mvnrepository.com/artifact/javax.servlet/
 jackson-core | 2.9.6 | Apache License 2.0 | https://mvnrepository.com/artifact/com.fasterxml.jackson.core/jackson-core
 commons-compress | 1.18 | Apache License 2.0 | https://mvnrepository.com/artifact/org.apache.commons/commons-compress
 commons-fileupload | 1.4 | Apache License 2.0 | https://mvnrepository.com/artifact/commons-fileupload/commons-fileupload
+jasypt | 1.9.2 | Apache License 2.0 | http://www.jasypt.org/license.html
 apache poi | 4.1.0 | Apache License 2.0 | https://poi.apache.org
 aws-java-sdk | 1.11.623 | Apache License 2.0 | https://mvnrepository.com/artifact/com.amazonaws/aws-java-sdk
 json-simple | 1.1 | Apache License 2.0 | https://mvnrepository.com/artifact/com.googlecode.json-simple/json-simple
